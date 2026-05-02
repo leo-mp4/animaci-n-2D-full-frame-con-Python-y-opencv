@@ -7,8 +7,6 @@ mi_area = Area(xInicial=50, yInicial=50, ancho=200, alto=200)
 pos_ini = Posicion2D(posX=0, posY=0)
 pos_fin = Posicion2D(posX=500, posY=500)
 
-# instanciar la clase Fuentes indicando el metodo de refinamiento
-
 generador = Fuentes(
     ruta_imagen="prueba3.jpg", 
     area=mi_area, 
